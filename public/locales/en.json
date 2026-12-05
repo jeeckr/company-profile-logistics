@@ -1,0 +1,523 @@
+{
+  "menu": {
+    "homepage": "Main Menu",
+    "trackPackage": "Track Package",
+    "checkRates": "Check Rates",
+    "checkSchedule": "Check Schedule",
+    "faq": "FAQ",
+    "termCondition": "Terms & Conditions",
+    "privacyPolice": "Privacy Policies",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "footer": {
+    "description": "A trusted partner for international cargo forwarding",
+    "contactInformation": "Contact Information"
+  },
+  "home": {
+    "hero": {
+      "title": "International Cargo Shipping, Simpler and Safer",
+      "description": "A practical forwarding service for sending goods abroad, with clear pricing, tracking and dependable handling.",
+      "download": "Download The App Now !"
+    },
+    "customerService": {
+      "title": "Why Delta Harbor Logistics?",
+      "description": "We put customer satisfaction first with competitive pricing and fast processing, so businesses trust us with their overseas shipments.",
+      "services": [
+        {
+          "name": "Shipping to 100+ Countries",
+          "description": "Our network covers more than 100 destination countries. Tell us where it needs to go."
+        },
+        {
+          "name": "Convenient",
+          "description": "A user-friendly, fast and responsive website that makes it easy to check rates, schedules and tracking."
+        },
+        {
+          "name": "Safe Shipment",
+          "description": "Every shipment is handled with detailed control from arrival, inspection and repacking to final dispatch, so it reaches the recipient safely."
+        }
+      ]
+    },
+    "shippingMethod": {
+      "badge": "Shipping Method",
+      "title": "Shipping Method to Delta Harbor Logistics",
+      "data": [
+        {
+          "key": 1,
+          "title": "Drop Off at Our Office",
+          "description": "Bring your cargo to our office and we will take care of the overseas shipping process."
+        },
+        {
+          "key": 2,
+          "title": "Send Via Courier",
+          "description": "Send your cargo to our office through any courier service and we will forward it to the destination country."
+        },
+        {
+          "key": 3,
+          "title": "Pick Up by Our Team",
+          "description": "Have our team collect the cargo from the location nearest to you."
+        }
+      ]
+    },
+    "trackingPackage": {
+      "badge": "Tracking Package",
+      "title": "Track Your Shipment Status",
+      "description": "You can easily check the shipment status of your package on the website by inputting the receipt number we provide."
+    },
+    "shippingSchedule": {
+      "badge": "Shipping Schedule",
+      "title": "Check the Shipping Schedule to Your Destination Country",
+      "description": "You can easily check the shipping schedule to your destination country to know when your cargo can be shipped there."
+    },
+    "customerTestimony": {
+      "title": "Customers Testimony",
+      "description": "We are grateful that many customers have been helped by our services."
+    },
+    "videoTestimony": {
+      "title": "Video Testimony"
+    },
+    "promotion": {
+      "title": "Ship Smarter with Delta Harbor Logistics",
+      "description": "Clear rates, schedules and tracking in one place. Start exploring now!"
+    }
+  },
+  "trackPackage": {
+    "hero": {
+      "title": "Track Your Shipment",
+      "description": "You can easily check the shipment status of your package on the website by inputting the receipt number we provide."
+    },
+    "form": {
+      "receiptNumber": {
+        "label": "Receipt Number",
+        "placeholder": "Try DH-DEMO-001"
+      },
+      "button": "Track Package"
+    },
+    "content": {
+      "title": "Tracking Details",
+      "receiptNumber": "Receipt Number",
+      "sellerBuyer": {
+        "title": "Seller & Buyer",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Package Type"
+            },
+            {
+              "key": 2,
+              "columnName": "Sender"
+            },
+            {
+              "key": 3,
+              "columnName": "Transhipper"
+            },
+            {
+              "key": 4,
+              "columnName": "Origin"
+            },
+            {
+              "key": 5,
+              "columnName": "Destination"
+            }
+          ],
+          "tbody": [
+            "Retail",
+            "Wholesale"
+          ]
+        }
+      },
+      "boxDetail": {
+        "title": "Box Detail",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Box Type"
+            },
+            {
+              "key": 2,
+              "columnName": "Description"
+            }
+          ]
+        }
+      },
+      "itemDescription": {
+        "title": "Item Description",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Package"
+            },
+            {
+              "key": 2,
+              "columnName": "Item Name"
+            },
+            {
+              "key": 3,
+              "columnName": "Item Category"
+            },
+            {
+              "key": 4,
+              "columnName": "Quantity"
+            },
+            {
+              "key": 5,
+              "columnName": "Weight (kg)"
+            }
+          ]
+        }
+      },
+      "history": {
+        "title": "Shipping History",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Date & Time"
+            },
+            {
+              "key": 2,
+              "columnName": "History"
+            },
+            {
+              "key": 3,
+              "columnName": "Image / Video"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Not Found",
+      "description": "Please Enter Your Receipt Number"
+    },
+    "notExist": {
+      "title": "Receipt Number Not Found",
+      "description": "Please re-enter your receipt number or contact customer support us via e-mail"
+    },
+    "validate": [
+      {
+        "trackingCode": "Receipt number can't be empty !"
+      }
+    ]
+  },
+  "checkRates": {
+    "hero": {
+      "title": "Check Shipping Rates",
+      "description": "You can easily check the shipping rates to your destination country."
+    },
+    "form": {
+      "destination": {
+        "label": "Destination",
+        "placeholder": "Choose One"
+      },
+      "button": "Check Rates"
+    },
+    "content": {
+      "title": "Shipping Rates",
+      "bag": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Package Size"
+            },
+            {
+              "key": 2,
+              "columnName": "Description"
+            },
+            {
+              "key": 3,
+              "columnName": "Price"
+            }
+          ]
+        }
+      },
+      "box": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Crate Size"
+            },
+            {
+              "key": 2,
+              "columnName": "Description"
+            },
+            {
+              "key": 3,
+              "columnName": "Max Weight"
+            },
+            {
+              "key": 4,
+              "columnName": "Price"
+            }
+          ]
+        }
+      },
+      "package": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Name"
+            },
+            {
+              "key": 2,
+              "columnName": "Package Type"
+            },
+            {
+              "key": 3,
+              "columnName": "Price"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Not Found",
+      "description": "Please choose country first"
+    },
+    "notExist": {
+      "title": "Shipping Rate Not Found",
+      "description": "Please re-choose the destination or contact customer support us via e-mail"
+    },
+    "validate": [
+      {
+        "destination": "Choose country first !"
+      }
+    ]
+  },
+  "checkSchedule": {
+    "hero": {
+      "title": "Check the Shipping Schedule to Your Destination",
+      "description": "You can easily check the shipping schedule to your destination country to know when your cargo can be shipped there."
+    },
+    "form": {
+      "destination": {
+        "label": "Destination",
+        "placeholder": "Choose One"
+      },
+      "transhipper": {
+        "label": "Transhipper",
+        "placeholder": "Choose Country First"
+      },
+      "button": "Check Schedule"
+    },
+    "content": {
+      "title": "Check Schedule",
+      "schedule": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Transhipper"
+            },
+            {
+              "key": 2,
+              "columnName": "Shipping Type"
+            },
+            {
+              "key": 3,
+              "columnName": "Destination"
+            },
+            {
+              "key": 4,
+              "columnName": "Closing Date"
+            },
+            {
+              "key": 5,
+              "columnName": "Shipping Date"
+            },
+            {
+              "key": 6,
+              "columnName": "Arrival Date"
+            },
+            {
+              "key": 7,
+              "columnName": "Transit Country"
+            },
+            {
+              "key": 8,
+              "columnName": "Connecting Date"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Not Found",
+      "description": "Please choose country first"
+    },
+    "notExist": {
+      "title": "Schedule Not Found",
+      "description": "Please re-choose the destination and transhipper or contact customer support us via e-mail"
+    },
+    "validate": [
+      {
+        "destination": "Choose country first !"
+      },
+      {
+        "transhipper": "Choose transhipper first !"
+      }
+    ]
+  },
+  "faq": {
+    "hero": {
+      "title": "Frequently Asked Questions",
+      "description": "Frequently asked questions about our cargo shipping service."
+    },
+    "content": {
+      "title": "Question Category",
+      "categories": [
+        {
+          "key": "my-account",
+          "title": "My Account"
+        },
+        {
+          "key": "my-order",
+          "title": "My Order"
+        },
+        {
+          "key": "payment",
+          "title": "Payment"
+        },
+        {
+          "key": "delivery",
+          "title": "Delivery"
+        },
+        {
+          "key": "refund",
+          "title": "Refund"
+        },
+        {
+          "key": "order-complaint",
+          "title": "Order Complaint"
+        },
+        {
+          "key": "promotion",
+          "title": "Promotion"
+        },
+        {
+          "key": "other",
+          "title": "Other"
+        }
+      ],
+      "button": "See More",
+      "buttonBack": "Back to Question Category"
+    },
+    "notExist": {
+      "title": "Data Not Found",
+      "description": "If you don't find any relevant answer, please contact us at"
+    },
+    "notFound": {
+      "title": "FAQ Not Found",
+      "description": "Please contact customer support us via e-mail"
+    }
+  },
+  "termsConditions": {
+    "hero": {
+      "title": "Terms & Conditions",
+      "description": "You can learn our terms & conditions before using our services."
+    },
+    "content": {
+      "title": "Terms And Conditions",
+      "subtitle": "SHIPPING PROCESS AND POLICY",
+      "list": [
+        "This is a demo website. All content, prices, schedules and company details are fictional.",
+        "The forwarding service handles shipments of goods from senders to recipients worldwide.",
+        "The forwarding cost covers transport from our hub to the destination partner.",
+        "Senders must settle shipping costs prior to the shipping date.",
+        "We handle export customs clearance and inspection before dispatch.",
+        "Recipients pay import duties and last-mile delivery costs directly to the destination partner.",
+        "In case of damage on arrival, the claim must be reported with photos within 48 hours.",
+        "In case of loss in transit, the forwarder covers the declared value up to the agreed limit.",
+        "Partners will take care of the cargo in transit and repack it when needed before delivery.",
+        "The forwarder holds no responsibility for delays caused by customs or force majeure."
+      ]
+    }
+  },
+  "privacyPolicies": {
+    "hero": {
+      "title": "Privacy Policy",
+      "description": "You can learn our privacy policies before using our services."
+    },
+    "content": {
+      "title": "Privacy Policy",
+      "descriptions": [
+        "If you require more information or have questions about our privacy policy, please feel free to contact us by email at hello@example.com.",
+        "At Delta Harbor Logistics we consider the privacy of our visitors to be extremely important. This privacy policy document describes in detail the types of personal information collected and recorded by the Delta Harbor Logistics and how we use it."
+      ],
+      "categories": [
+        {
+          "title": "Log Files",
+          "descriptions": [
+            "Like many other websites and apps, Delta Harbor Logistics makes use of log files. These files simply log visitors to the site, usually a standard procedure for hosting companies and part of hosting analytics services. The information inside the address log files includes internet protocol (IP), browser type, Internet Service Provider (ISP), date/time stamp, referring/exit pages, and possibly the number of clicks. This information is used to analyze trends, administer the site, track users' movement around the site and gather demographic information. IP addresses and other such information are not linked to any personally identifiable information."
+          ]
+        },
+        {
+          "title": "Cookies and Web",
+          "descriptions": [
+            "The Delta Harbor Logistics uses cookies to store information about visitors preferences, to record user-specific information on which pages the site visitor accessed or visited, and to personalize or customize the content of our web pages & apps based on the visitor's browser type and device. or others. Information that visitors send via their browsers & devices."
+          ]
+        },
+        {
+          "title": "Only Online Privacy Policy",
+          "descriptions": [
+            "This privacy policy applies only to our online activities and is valid for visitors to our website and applications regarding information shared and/or collected there.",
+            "This policy does not apply to any information collected offline or through channels other than this website and application."
+          ]
+        },
+        {
+          "title": "Permission",
+          "descriptions": [
+            "By using our website & App, you hereby consent to our privacy policy and agree to its terms."
+          ]
+        },
+        {
+          "title": "Renew",
+          "descriptions": [
+            "Should we update, amend, or make any changes to our privacy policy, those changes will be posted here."
+          ]
+        }
+      ]
+    }
+  },
+  "login": {
+    "hero": {
+      "title": "Welcome back",
+      "description": "Sign in to manage your shipments, view your rates and keep track of every delivery in one place."
+    },
+    "form": {
+      "title": "Sign in",
+      "description": "Use the demo account below to try the login flow.",
+      "email": {
+        "label": "Email",
+        "placeholder": "Input your email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Input your password"
+      },
+      "button": "Login"
+    },
+    "demo": {
+      "title": "Demo account",
+      "email": "Email",
+      "password": "Password"
+    },
+    "validate": {
+      "required": "Email and password are required !",
+      "invalid": "Invalid email or password !"
+    },
+    "success": "Login successfully !"
+  },
+  "notification": {
+    "error": "Something went wrong",
+    "success": "Success",
+    "info": "Heads up",
+    "warning": "Warning"
+  }
+}

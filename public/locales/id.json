@@ -1,0 +1,523 @@
+{
+  "menu": {
+    "homepage": "Beranda",
+    "trackPackage": "Lacak Paket",
+    "checkRates": "Cek Tarif",
+    "checkSchedule": "Cek Jadwal",
+    "faq": "Pertanyaan Umum",
+    "termCondition": "Syarat & Ketentuan",
+    "privacyPolice": "Kebijakan Privasi",
+    "login": "Masuk",
+    "logout": "Keluar"
+  },
+  "footer": {
+    "description": "Mitra tepercaya untuk pengiriman kargo internasional",
+    "contactInformation": "Informasi Kontak"
+  },
+  "home": {
+    "hero": {
+      "title": "Pengiriman Kargo Internasional, Lebih Mudah dan Aman",
+      "description": "Layanan forwarding praktis untuk mengirim barang ke luar negeri dengan tarif jelas, pelacakan, dan penanganan yang andal.",
+      "download": "Unduh Aplikasinya Sekarang !"
+    },
+    "customerService": {
+      "title": "Kenapa harus Delta Harbor Logistics?",
+      "description": "Kami memprioritaskan kepuasan pelanggan dengan memberikan harga yang kompetitif dan proses yang cepat, sehingga kami dipercaya oleh banyak pelanggan untuk menangani pengiriman barang ke luar negeri.",
+      "services": [
+        {
+          "name": "Pengiriman ke 100+ Negara",
+          "description": "Kami melayani pengiriman ke lebih dari 100 negara di dunia. Kami bisa menjadi solusi pengiriman barang anda."
+        },
+        {
+          "name": "Praktis",
+          "description": "Website yang mudah digunakan, cepat, dan responsif untuk mengecek tarif, jadwal, dan pelacakan."
+        },
+        {
+          "name": "Pengiriman Aman",
+          "description": "Kami mengontrol barang yang akan diekspor mulai dari kedatangan, proses inspeksi, proses pengemasan kembali, dan proses pengiriman untuk memastikan barang sampai ke tangan penerima dengan selamat."
+        }
+      ]
+    },
+    "shippingMethod": {
+      "badge": "Metode Pengiriman",
+      "title": "Metode Pengiriman ke Delta Harbor Logistics",
+      "data": [
+        {
+          "key": 1,
+          "title": "Datang Langsung ke Kantor Delta Harbor Logistics",
+          "description": "Anda bisa langsung menyerahkan barang anda ke kantor kami untuk dikirim ke luar negeri."
+        },
+        {
+          "key": 2,
+          "title": "Kirim Melalui Kurir",
+          "description": "Anda bisa mengirimkan barang anda melalui jasa ekspedisi lain ke kantor kami untuk dikirim ke negara tujuan."
+        },
+        {
+          "key": 3,
+          "title": "Dijemput oleh Delta Harbor Logistics",
+          "description": "Anda dapat mengirim barang ke stasiun kereta / terminal bus / bandara / travel yang terdekat dengan kantor kami dan bisa kami lakukan penjemputan di sana."
+        }
+      ]
+    },
+    "trackingPackage": {
+      "badge": "Lacak Paket",
+      "title": "Lacak Status Pengiriman Anda",
+      "description": "Anda bisa dengan mudah melakukan pengecekan status pengiriman paket anda di website dengan cara memasukkan nomor resi yang kami berikan."
+    },
+    "shippingSchedule": {
+      "badge": "Jadwal Pengiriman",
+      "title": "Cek Jadwal Pengiriman ke Negara yang Dituju",
+      "description": "Anda bisa dengan mudah melihat jadwal pengiriman ke negara yang anda tuju sehingga anda dapat mengetahui kapan barang anda dapat dikirimkan ke negara tujuan."
+    },
+    "customerTestimony": {
+      "title": "Testimoni Pelanggan",
+      "description": "Kami bersyukur sudah banyak pelanggan yang terbantu dengan jasa kami."
+    },
+    "videoTestimony": {
+      "title": "Video Testimoni"
+    },
+    "promotion": {
+      "title": "Kirim Lebih Cerdas dengan Delta Harbor Logistics",
+      "description": "Tarif, jadwal, dan pelacakan yang jelas dalam satu tempat. Mulai jelajahi sekarang!"
+    }
+  },
+  "trackPackage": {
+    "hero": {
+      "title": "Lacak Pengiriman Anda",
+      "description": "Anda bisa dengan mudah melakukan pengecekan status pengiriman paket anda di website dengan cara memasukkan nomor resi yang kami berikan."
+    },
+    "form": {
+      "receiptNumber": {
+        "label": "Nomor Resi",
+        "placeholder": "Coba DH-DEMO-001"
+      },
+      "button": "Lacak Paket"
+    },
+    "content": {
+      "title": "Detail Lacak Paket",
+      "receiptNumber": "Nomor Resi",
+      "sellerBuyer": {
+        "title": "Penjual & Pembeli",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Jenis Paket"
+            },
+            {
+              "key": 2,
+              "columnName": "Pengirim"
+            },
+            {
+              "key": 3,
+              "columnName": "Transhipper"
+            },
+            {
+              "key": 4,
+              "columnName": "Negara Asal"
+            },
+            {
+              "key": 5,
+              "columnName": "Negara Tujuan"
+            }
+          ],
+          "tbody": [
+            "Eceran",
+            "Partaian"
+          ]
+        }
+      },
+      "boxDetail": {
+        "title": "Detail Box",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Tipe Box"
+            },
+            {
+              "key": 2,
+              "columnName": "Deskripsi"
+            }
+          ]
+        }
+      },
+      "itemDescription": {
+        "title": "Deskripsi Paket",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Paket"
+            },
+            {
+              "key": 2,
+              "columnName": "Paket Box"
+            },
+            {
+              "key": 3,
+              "columnName": "Nama Barang"
+            },
+            {
+              "key": 4,
+              "columnName": "Kategori Barang"
+            },
+            {
+              "key": 5,
+              "columnName": "Berat (kg)"
+            }
+          ]
+        }
+      },
+      "history": {
+        "title": "Riwayat Pengiriman",
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Tanggal & Waktu"
+            },
+            {
+              "key": 2,
+              "columnName": "Riwayat"
+            },
+            {
+              "key": 3,
+              "columnName": "Gambar / Vidio"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Tidak Ditemukan",
+      "description": "Silahkan Masukan Nomor Resi Anda"
+    },
+    "notExist": {
+      "title": "Nomor Resi Tidak Ditemukan",
+      "description": "Silahkan masukan kembali nomor resi anda atau hubungi layanan bantuan lewat email"
+    },
+    "validate": [
+      {
+        "trackingCode": "Nomor resi tidak boleh kosong !"
+      }
+    ]
+  },
+  "checkRates": {
+    "hero": {
+      "title": "Cek Tarif Pengiriman",
+      "description": "Anda bisa dengan mudah melihat tarif pengiriman ke negara anda tuju."
+    },
+    "form": {
+      "destination": {
+        "label": "Tujuan",
+        "placeholder": "Pilih Salah Satu"
+      },
+      "button": "Cek Tarif"
+    },
+    "content": {
+      "title": "Cek Tarif Pengiriman",
+      "bag": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Ukuran Plastik"
+            },
+            {
+              "key": 2,
+              "columnName": "Deskripsi"
+            },
+            {
+              "key": 3,
+              "columnName": "Harga"
+            }
+          ]
+        }
+      },
+      "box": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Ukuran Box"
+            },
+            {
+              "key": 2,
+              "columnName": "Deskripsi"
+            },
+            {
+              "key": 3,
+              "columnName": "Berat Maksimal"
+            },
+            {
+              "key": 4,
+              "columnName": "Harga"
+            }
+          ]
+        }
+      },
+      "package": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Nama"
+            },
+            {
+              "key": 2,
+              "columnName": "Tipe Kemasan"
+            },
+            {
+              "key": 3,
+              "columnName": "Harga"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Tidak Ditemukan",
+      "description": "Silahkan Pilih Negara Terlebih Dahulu"
+    },
+    "notExist": {
+      "title": "Biaya Pengiriman Tidak Ditemukan",
+      "description": "Silahkan pilih kembali negara tujuan atau hubungi layanan bantuan lewat email"
+    },
+    "validate": [
+      {
+        "destination": "Pilih negara terlebih dahulu !"
+      }
+    ]
+  },
+  "checkSchedule": {
+    "hero": {
+      "title": "Cek Jadwal Pengiriman ke Negara Tujuan",
+      "description": "Anda bisa dengan mudah melihat jadwal pengiriman ke negara yang anda tuju sehingga anda dapat mengetahui kapan barang anda dapat dikirimkan ke negara tujuan."
+    },
+    "form": {
+      "destination": {
+        "label": "Tujuan",
+        "placeholder": "Pilih Salah Satu"
+      },
+      "transhipper": {
+        "label": "Transhipper",
+        "placeholder": "Pilih Negara Terlebih Dahulu"
+      },
+      "button": "Cek Jadwal"
+    },
+    "content": {
+      "title": "Cek Jadwal Pengiriman",
+      "schedule": {
+        "table": {
+          "thead": [
+            {
+              "key": 1,
+              "columnName": "Transhipper"
+            },
+            {
+              "key": 2,
+              "columnName": "Jenis Pengiriman"
+            },
+            {
+              "key": 3,
+              "columnName": "Tujuan"
+            },
+            {
+              "key": 4,
+              "columnName": "Tanggal Batas Pendaftaran"
+            },
+            {
+              "key": 5,
+              "columnName": "Tanggal Pengiriman"
+            },
+            {
+              "key": 6,
+              "columnName": "Tanggal Sampai Tujuan"
+            },
+            {
+              "key": 7,
+              "columnName": "Negara Transit"
+            },
+            {
+              "key": 8,
+              "columnName": "Tanggal Penerbangan Lanjutan"
+            }
+          ]
+        }
+      }
+    },
+    "notFound": {
+      "title": "Data Tidak Ditemukan",
+      "description": "Silahkan Pilih Negara Terlebih Dahulu"
+    },
+    "notExist": {
+      "title": "Jadwal Tidak Ditemukan",
+      "description": "Silahkan pilih kembali negara tujuan dan transhipper atau hubungi layanan bantuan lewat email"
+    },
+    "validate": [
+      {
+        "destination": "Pilih negara terlebih dahulu !"
+      },
+      {
+        "transhipper": "Pilih transhipper terlebih dahulu !"
+      }
+    ]
+  },
+  "faq": {
+    "hero": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "description": "Pertanyaan umum tentang layanan pengiriman barang kami."
+    },
+    "content": {
+      "title": "Kategori Pertanyaan",
+      "categories": [
+        {
+          "key": "my-account",
+          "title": "Akun Saya"
+        },
+        {
+          "key": "my-order",
+          "title": "Pesanan Saya"
+        },
+        {
+          "key": "payment",
+          "title": "Pembayaran"
+        },
+        {
+          "key": "delivery",
+          "title": "Pengiriman"
+        },
+        {
+          "key": "refund",
+          "title": "Pengembalian Dana"
+        },
+        {
+          "key": "order-complaint",
+          "title": "Komplain Pesanan"
+        },
+        {
+          "key": "promotion",
+          "title": "Promosi"
+        },
+        {
+          "key": "other",
+          "title": "Lainnya"
+        }
+      ],
+      "button": "Lihat Selengkapnya",
+      "buttonBack": "Lihat Kategori Pertanyaan"
+    },
+    "notExist": {
+      "title": "Data Tidak Ditemukan",
+      "description": "Jika tidak ada jawaban pertanyaan Anda, hubungi kami melalui email"
+    },
+    "notFound": {
+      "title": "Pertanyaan Umum Tidak Ditemukan",
+      "description": "Silahkan hubungi layanan bantuan lewat email"
+    }
+  },
+  "termsConditions": {
+    "hero": {
+      "title": "Syarat & Ketentuan",
+      "description": "Anda bisa mempelajari syarat & ketentuan kami sebelum menggunakan jasa kami."
+    },
+    "content": {
+      "title": "Syarat Dan Ketentuan",
+      "subtitle": "PROSES DAN KEBIJAKAN PENGIRIMAN",
+      "list": [
+        "Ini adalah website demo. Seluruh konten, harga, jadwal, dan data perusahaan bersifat fiktif.",
+        "Layanan forwarding menangani pengiriman barang dari pengirim ke penerima di seluruh dunia.",
+        "Biaya forwarding mencakup pengangkutan dari hub kami ke mitra di negara tujuan.",
+        "Pengirim wajib melunasi biaya pengiriman sebelum tanggal pengiriman.",
+        "Kami menangani pengurusan bea cukai ekspor dan pemeriksaan sebelum pengiriman.",
+        "Penerima membayar bea masuk dan biaya pengantaran terakhir langsung kepada mitra di negara tujuan.",
+        "Jika barang rusak saat tiba, klaim harus dilaporkan beserta foto dalam 48 jam.",
+        "Jika barang hilang dalam perjalanan, forwarder mengganti nilai yang dideklarasikan hingga batas yang disepakati.",
+        "Mitra akan menjaga kargo selama perjalanan dan mengemas ulang bila diperlukan sebelum pengantaran.",
+        "Forwarder tidak bertanggung jawab atas keterlambatan akibat bea cukai atau force majeure."
+      ]
+    }
+  },
+  "privacyPolicies": {
+    "hero": {
+      "title": "Kebijakan Privasi",
+      "description": "Anda bisa mempelajari kebijakan privasi kami sebelum menggunakan jasa kami."
+    },
+    "content": {
+      "title": "Kebijakan Privasi",
+      "descriptions": [
+        "Jika Anda memerlukan informasi lebih lanjut atau memiliki pertanyaan tentang kebijakan privasi kami, jangan ragu untuk menghubungi kami melalui email di hello@example.com.",
+        "Di aplikasi Delta Harbor Logistics kami menganggap privasi pengunjung kami sangat penting. Dokumen kebijakan privasi ini menjelaskan secara rinci jenis informasi pribadi yang dikumpulkan dan dicatat oleh aplikasi Delta Harbor Logistics bagaimana kami menggunakannya."
+      ],
+      "categories": [
+        {
+          "title": "File Log",
+          "descriptions": [
+            "Seperti banyak situs web dan aplikasi lainnya, Delta Harbor Logistics menggunakan file log. File-file ini hanya mencatat pengunjung ke situs, biasanya merupakan prosedur standar untuk perusahaan hosting dan bagian dari analitik layanan hosting. Informasi di dalam file log termasuk alamat protokol internet (IP), jenis browser, Penyedia Layanan Internet (ISP), cap tanggal/waktu, halaman rujukan/keluar, dan kemungkinan jumlah klik. Informasi ini digunakan untuk menganalisis tren, mengelola situs, melacak pergerakan pengguna di sekitar situs dan mengumpulkan informasi demografis. Alamat IP, dan informasi lain semacam itu tidak terkait dengan informasi apa pun yang dapat diidentifikasi secara pribadi."
+          ]
+        },
+        {
+          "title": "Cookie dan Suar Web",
+          "descriptions": [
+            "Aplikasi Delta Harbor Logistics menggunakan cookies untuk menyimpan informasi tentang preferensi pengunjung, untuk merekam informasi spesifik pengguna di halaman mana yang diakses atau dikunjungi pengunjung situs, dan untuk mempersonalisasi atau menyesuaikan konten halaman web & aplikasi kami berdasarkan jenis browser dan perangkat pengunjung atau lainnya. Informasi yang dikirim pengunjung melalui browser & perangkat mereka."
+          ]
+        },
+        {
+          "title": "Hanya Kebijakan Privasi Daring",
+          "descriptions": [
+            "Kebijakan privasi ini hanya berlaku untuk aktivitas online kami dan berlaku untuk pengunjung situs web dan aplikasi kami dan mengenai informasi yang dibagikan dan/atau dikumpulkan disana.",
+            "Kebijakan ini tidak berlaku untuk informasi apa pun yang dikumpulkan secara offline atau melalui saluran selain situs web dan aplikasi ini."
+          ]
+        },
+        {
+          "title": "Izin",
+          "descriptions": [
+            "Dengan menggunakan situs web & Aplikasi kamu, Anda dengan ini menyetujui kebijakan privasi kami dan menyetujui persyaratannya."
+          ]
+        },
+        {
+          "title": "Memperbarui",
+          "descriptions": [
+            "Jika kami memperbarui, mengubah, atau membuat perubahan apapun pada kebijakan privasi kami, perubahan tersebut akan diposting di sini."
+          ]
+        }
+      ]
+    }
+  },
+  "login": {
+    "hero": {
+      "title": "Selamat datang kembali",
+      "description": "Masuk untuk mengelola pengiriman, melihat tarif, dan memantau setiap pengiriman di satu tempat."
+    },
+    "form": {
+      "title": "Masuk",
+      "description": "Gunakan akun demo di bawah ini untuk mencoba alur login.",
+      "email": {
+        "label": "Email",
+        "placeholder": "Masukkan email"
+      },
+      "password": {
+        "label": "Kata Sandi",
+        "placeholder": "Masukkan kata sandi"
+      },
+      "button": "Masuk"
+    },
+    "demo": {
+      "title": "Akun demo",
+      "email": "Email",
+      "password": "Kata sandi"
+    },
+    "validate": {
+      "required": "Email dan kata sandi wajib diisi !",
+      "invalid": "Email atau kata sandi salah !"
+    },
+    "success": "Berhasil masuk !"
+  },
+  "notification": {
+    "error": "Terjadi kesalahan",
+    "success": "Berhasil",
+    "info": "Informasi",
+    "warning": "Peringatan"
+  }
+}

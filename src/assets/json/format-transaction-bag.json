@@ -1,0 +1,46 @@
+{
+    "user_id": "685",
+    "send_type": "Direct",
+    "seller": {
+        "user_id": "685",
+        "name": "Indra Rukmana",
+        "phone_number_code": "62",
+        "phone_number": "087798710501",
+        "address": "jl masjid al mubarok, joglo meruya jakarta barat",
+        "email": "zerickindra@gmail.com"
+    },
+    "payment": {
+        "payment_method_id": "6",
+        "nominal": "14880000",
+        "status": "Unpaid"
+    },
+    "buyer": [
+        {
+            "schedule_id": "3901",
+            "name": "Test 1",
+            "phone_number_code": "61",
+            "phone_number": "778778778",
+            "address": "Test Address",
+            "email": "test1@gmail.com",
+            "package_type": "Bag",
+            "package": [
+                {
+                    "fish_type": "Multiple Fish",
+                    "fish_id": "128",
+                    "fish_note": "Test Note",
+                    "fish_qty": "2",
+                    "male": "1",
+                    "female": "1",
+                    "fish_length": "10",
+                    "fish_weight": "900",
+                    "fish_volume": "200.0",
+                    "fish_color": "Red",
+                    "video_url": "Test Video",
+                    "bag_price_id": "171",
+                    "image": {}
+                }
+            ]
+        }
+    ],
+    "language": "english"
+}
